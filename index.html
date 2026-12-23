@@ -3,27 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Waik LLC</title>
-<meta name="description" content="Waik LLC builds simple, private tools for families managing food allergies.">
-<link rel="stylesheet" href="style.css">
+<title>Waik LLC | Software for families managing food allergies</title>
+<meta name="description" content="Waik LLC is a Minnesota software company. We make Allergy Tracker, an app that helps parents keep food allergy records and check product labels.">
+<link rel="canonical" href="https://waik.co/">
+<meta property="og:title" content="Waik LLC | Software for families managing food allergies">
+<meta property="og:description" content="Waik LLC is a Minnesota software company. We make Allergy Tracker, an app that helps parents keep food allergy records and check product labels.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Waik LLC">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="wrap">
-  <a class="brand" href="/">waik</a>
-  <nav><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a></nav>
+  <a class="brand" href="/" aria-label="Waik LLC home">waik</a>
+  <nav aria-label="Main"><a href="/allergy-tracker.html">Allergy Tracker</a><a href="/label-guide.html">Label guide</a><a href="/about.html">About</a><a href="/support.html">Support</a></nav>
 </header>
-<main class="wrap hero">
-  <h1>Calm, simple tools for families living with food allergies.</h1>
-  <p class="lede">Waik LLC is a small independent software company based in Minnesota. Our first app helps parents track allergies, reactions, and food introductions for each child, all in one private place.</p>
-  <ul class="points">
-    <li><strong>Per-child profiles.</strong> Allergies, severities, and notes for everyone in the family.</li>
-    <li><strong>Food introductions.</strong> Step-by-step logging you can share with your allergist.</li>
-    <li><strong>Label checks.</strong> Scan a product and see which children it may affect.</li>
-  </ul>
-  <p class="status">Coming soon to the App Store.</p>
-  <p>Questions or partnership inquiries: <a href="mailto:javinforrester@waik.co">javinforrester@waik.co</a></p>
+<main id="main">
+<section class="wrap hero two">
+  <div>
+    <h1>Software for families living with food allergies</h1>
+    <p class="lede">Waik LLC is an independent software company in Minnesota. We make Allergy Tracker, an app that keeps a child’s allergies, food introductions and reactions in one record, and checks product labels against it.</p>
+    <p class="meta">Allergy Tracker is in development for iPhone.</p>
+    <p class="actions"><a class="btn" href="/allergy-tracker.html">See Allergy Tracker</a><a href="/about.html">About the company</a></p>
+  </div>
+  
+<figure class="phone-fig">
+  <div class="phone" role="img" aria-label="Example product check: a chocolate spread containing milk is marked not safe for Sam, who has a milk allergy.">
+    <div class="ph-head"><b>Chocolate hazelnut spread</b><small>Checking for Sam</small></div>
+    <div class="ph-alert"><b>Not safe for Sam</b><span>This product contains one of their allergens.</span><em>contains milk: Milk allergy (severe)</em></div>
+    <div class="ph-line"><b>On the label</b><span>Contains: milk, hazelnuts, soybeans</span></div>
+    <div class="ph-note">Not medical advice. Follow your allergist’s plan and always read the label.</div>
+  </div>
+  <figcaption>Illustration of a product check, with sample data.</figcaption>
+</figure>
+</section>
+<section class="band"><div class="wrap">
+  <h2>What Allergy Tracker does</h2>
+  <div class="grid">
+    <div><h3>Keeps one record per child</h3><p>Allergies, how severe they are, which foods are fine, and which haven’t been tried yet.</p></div>
+    <div><h3>Logs food introductions</h3><p>Once your allergist agrees, follow a fixed four- or six-step introduction and note what happened at each step.</p></div>
+    <div><h3>Checks product labels</h3><p>Scan a barcode to compare listed ingredients with your child’s allergies. If the data is incomplete, the app says so.</p></div>
+    <div><h3>Flags related foods</h3><p>Some foods are closely related, such as cashew and pistachio. The app points that out before you start a new one.</p></div>
+  </div>
+</div></section>
+<section class="wrap">
+  <h2>How we build it</h2>
+  <dl class="principles">
+    <dt>Unknown is never shown as safe</dt><dd>When a product’s ingredient data is missing, Allergy Tracker tells you it can’t check it. It never fills the gap with a green checkmark.</dd>
+    <dt>Your allergist is in charge</dt><dd>The app records and organizes. It doesn’t diagnose, and a doctor’s instructions always override what’s on screen.</dd>
+    <dt>Health records stay private</dt><dd>No ads, no tracking and no selling data. You can delete your account and records from inside the app. <a href="/privacy.html">Read the privacy policy</a>.</dd>
+  </dl>
+</section>
+<section class="wrap callout">
+  <h2>Reading a label without the app</h2>
+  <p>US packaged foods have to name nine major allergens, but “may contain” warnings are optional. Our short guide explains what a label does and doesn’t tell you.</p>
+  <p><a href="/label-guide.html">Read the label guide</a></p>
+</section>
+<section class="wrap">
+  <h2>Contact</h2>
+  <p>For questions, support or partnerships, email <a href="mailto:javinforrester@waik.co">javinforrester@waik.co</a>. We aim to reply within two business days.</p>
+</section>
 </main>
-<footer class="wrap">© <span id="y">2026</span> Waik LLC · Woodbury, Minnesota</footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong>Waik LLC</strong><br>
+      202 N Cedar Ave Ste 1, Owatonna, MN 55060<br>
+      <a href="mailto:javinforrester@waik.co">javinforrester@waik.co</a>
+    </div>
+    <nav aria-label="Footer"><a href="/allergy-tracker.html">Allergy Tracker</a><a href="/label-guide.html">Label guide</a><a href="/about.html">About</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy policy</a></nav>
+    <p>© 2026 Waik LLC. Allergy Tracker is a record-keeping tool, not medical advice.</p>
+  </div>
+</footer>
 </body>
 </html>
